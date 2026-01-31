@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div id="headd">
+        <h1>complaint portal</h1>
+    </div>
+    <div id="super">
+
+        <div id="cont">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            <label for="s-id">Student ID:</label>
+            <input type="number" id="s-id" required>
+            <label for="cmp">Complaint Related T</label>
+            <select id="cmp" required>
+                <option value="academics">Academics</option>
+                <option value="hostel">Hostel</option>
+                <option value="library">Library</option>
+                <option value="other">Other</option>
+            </select>
+            <label for="desc">Description:</label>
+            <textarea id="desc" required></textarea>
+            <button id="submit-btn">Submit</button>
+            <button onclick="window.location.href='/status'"
+                style="background: linear-gradient(to right, #ff7e5f, #feb47b); margin-top: 10px;">Check Status</button>
+        </div>
+    </div>
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

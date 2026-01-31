@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Node Test",
+    "studentId": "555",
+    "type": "other",
+    "description": "Test from node script",
+    "date": "31/1/2026, 10:31:35 pm"
+  },
+  {
+    "name": "Aditya raj",
+    "studentId": "22011434",
+    "type": "academics",
+    "description": "i am bored",
+    "date": "31/1/2026, 10:37:15 pm",
+    "id": "ml2kee8vqe7y3b48pw",
+    "status": "In Progress"
+  },
+  {
+    "name": "Aditya raj",
+    "studentId": "12222",
+    "type": "academics",
+    "description": "kjwefhp i",
+    "date": "31/1/2026, 10:37:39 pm",
+    "id": "ml2kewzenp5ec4qwtmh",
+    "status": "Resolved"
+  },
+  {
+    "name": "Aditya raj",
+    "studentId": "220111424",
+    "type": "academics",
+    "description": "i am bored",
+    "date": "31/1/2026, 10:38:16 pm",
+    "id": "ml2kfp3di2w85ax0whh",
+    "status": "Resolved"
+  }
+]
